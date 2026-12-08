@@ -1,0 +1,459 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+
+body{
+    background: #F1F0E8;
+}
+
+#header{
+    margin-top: -10px;
+    top: -1px;
+    left: 0px;
+    width: 100%;
+    height: 90px;
+    position: sticky;
+    background-color: #C3E2C2;
+    z-index: 999;
+    display: none;
+}
+
+#logobox{
+    position: absolute;
+    left: -70px;
+    top: -40px;
+}
+
+#logo, #logoo{
+    scale: 25%;
+    margin-top: -95px;
+    margin-bottom: -170px;
+}
+
+#logoTxt {
+    margin-left: -140px;
+    font-size: 30px;
+    font-family: 'Kaushan Script';
+}
+
+.link{
+    margin-top: 35px;
+    margin-left: 480px;
+    position: absolute;
+    font-family: sans-serif;
+    font-size: 17px;
+}
+
+.link a{
+    margin-left: 30px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.link a:hover {
+    border-bottom: 2px solid #333;
+}
+
+#HomePage{
+    border-bottom: 2px solid #333;
+}
+
+#labgenre{
+    margin-left: 40px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+#genreSelect {
+    padding: 3px 0px 3px 5px;
+    color: #333;
+    border-radius: 5px;
+    border: 2px solid #333;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#searchContainer{
+    width: 250px;
+    height: 40px;
+    background-color: #fff;
+    left: 1070px;
+    top: 30px;
+    position: absolute;
+    padding: 0 0 0 10px;
+}
+
+#searchBox{
+    width: 130px;
+    height: 40px;
+    background-color: #fff;
+    position: absolute;
+    outline: none;
+    border: none;
+    padding: 0 10px 0 10px;
+}
+
+#searchContainer i{
+    margin-top: 10px;
+}
+
+#searchBtn{
+    position: absolute;
+    margin-left: 180px;
+    border-radius: 5px;
+    border: none;
+    background-color: #f3c757;
+    padding: 12px 8px 12px 8px;
+    font-weight: bold;
+    transition: 0.2s all;
+}
+
+#searchBtn:hover{
+    background-color: #333;
+    color: #fff;
+}
+
+.profile{
+    top: 7px;
+    left: 1400px;
+    position: absolute;
+    width: 75px;
+    height: 75px;
+    border-radius: 999px;
+    background-color: #f3e057;
+    border-radius: 50%;
+    border: 1px solid #333;
+    cursor: pointer;
+}
+
+.pfbox{
+    display: none;
+    position: fixed;
+    margin-top: 90px;
+    margin-left: 1235px;
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+    background-color: whitesmoke;
+    box-shadow: 0 0 10px #333;
+    padding: 10px;
+}
+
+.pfimg{
+    width: 80px;
+    border-radius: 50%;
+    border: 1px solid #333;
+}
+
+.pfName{
+    margin-top: -90px;
+    margin-left: 95px;
+}
+
+.Name{
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 14px;
+}
+
+.manage{
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: lighter;
+    color: #333;
+    transition: all 0.3s;
+}
+
+.manage:hover{
+    color: #F79400;
+    text-decoration: underline;
+}
+
+hr{
+    margin-top: 15px;
+}
+
+.pfbody{
+    font-family: sans-serif;
+    padding-top: 15px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+
+.set{
+    padding-bottom: 20px;
+}
+
+.setting{
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.setting:hover{
+    color: #F79400;
+}
+
+.help{
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.help:hover{
+    color: #F79400;
+}
+
+.pfbody i{
+    margin-right: 10px;
+}
+
+.pffooter{
+    font-family: sans-serif;
+    font-weight: bold;
+    padding-top: 10px;
+    padding-left: 10px;
+    font-size: 18px;   
+    padding-bottom: 10px;
+    transition: all 0.3s;
+}
+
+.pffooter:hover{
+    border-radius: 10px;
+    background-color: #F79400;
+}
+
+.logout{
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.logout:hover{
+    color: white;
+}
+
+.pffooter i{
+    margin-right: 10px;
+}
+
+#bookContainer {
+    display: block;
+    height: 1700px;
+}
+
+#bb{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin-left: 190px;
+    width: 1160px;
+    margin-top: 10px;
+}
+
+.box{
+    margin-top: 30px;
+    width: 190px;
+    height: 300px;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px #333;
+    transition: 0.2s all;
+}
+
+.box:hover{
+    scale: 107%;
+    background-color: #ffe9a1;
+}
+
+.box2{
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 160px;
+    height: 220px;
+    background-color: #fdacac;
+}
+
+.image{
+    width: 160px;
+    height: 220px;
+}
+
+.title{
+    text-align: center;
+    font-family: sans-serif;
+}
+
+#bookDescription {
+    overflow: hidden;
+    display: none;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid #333;
+    width: 1200px;
+    height: 560px;
+    background-color: #e8d5bb;
+    border-radius: 10px;
+}
+
+.circle{
+    position: relative;
+    width: 999px;
+    height: 999px;
+    top: -200px;
+    left: -360px;
+    background: #e5a84d;
+    border-radius: 9999px;
+}
+
+.DesGrid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    position: relative;
+    left: 570px;
+}
+
+.DesImage{
+    width: 240px;
+    height: 350px;
+    box-shadow: 0px 0px 5px #333;
+    margin-top: 300px;
+}
+
+.DesText{
+    width: 428px;
+    margin-top: 270px;
+    font-family: sans-serif;
+    text-align: justify;
+}
+
+#DesTitle{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+#descriptionBackButton {
+    cursor: pointer;
+    margin-top: 30px;
+    margin-left: 170px;
+    padding: 5px 15px;
+    border-radius: 5px;
+    background-color: #e8d5bb;
+    font-weight: bold;
+    position: absolute;
+    z-index: 1;
+    transition: 0.2s all;
+}
+
+#descriptionBackButton:hover, #pdfBackButton:hover{
+    background-color: #333;
+    color: #fff;
+}
+
+#readButton {
+    margin-top: 10px;
+    cursor: pointer;
+    padding: 7px 25px;
+    font-weight: bold;
+    font-size: 15px;
+    border-radius: 10px;
+    background-color: #e5a84d;
+    transition: 0.2s all;
+}
+
+#readButton:hover{
+    background-color: #fff;
+}
+
+#save{
+    margin-left: 110px;
+    margin-top: -25px;
+}
+
+#save svg{
+    scale: 215%;
+    position: absolute;
+    transition: 0.2s all;
+}
+
+#save svg:hover{
+    scale: 245%;
+    color: #ff6f00;
+}
+
+#save1{
+    display: block;
+}
+
+#save2{
+    display: none;
+    color: #ff673d;
+}
+
+#logooo{
+    display: none;
+}
+
+#logoboxx{
+    position: absolute;
+    left: -62px;
+    top: -41px;
+}
+
+#logoTxtt{
+    margin-left: -140px;
+    font-size: 30px;
+    font-family: 'Kaushan Script';
+}
+
+#pdfBackButton{
+    cursor: pointer;
+    margin-top: 80px;
+    margin-left: 230px;
+    padding: 5px 15px;
+    border-radius: 5px;
+    background-color: #e8d5bb;
+    font-weight: bold;
+    position: absolute;
+    z-index: 1;
+    transition: 0.2s all;
+}
+
+#pdfViewer {
+    width: 800px;
+    height: 670px;
+    margin-top: -8px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#notFound {
+    margin-top: 20px;
+    color: red;
+    font-weight: bold;
+}
+
+#pdfCircle1{
+    display: none;
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    top: -200px;
+    left: -100px;
+    background: #C3E2C2;
+    border-radius: 9999px;
+}
+
+#pdfCircle2{
+    display: none;
+    position: absolute;
+    width: 170px;
+    height: 170px;
+    top: 350px;
+    left: 270px;
+    background: #f27f4e;
+    border-radius: 9999px;
+    filter: blur(5px);
+    z-index: -1;
+}

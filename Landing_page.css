@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Acme&family=Archivo+Black&family=Caveat:wght@500&family=Inter:wght@700&family=Kalam&family=Kalnia:wght@600&family=Lily+Script+One&family=Noto+Sans+Myanmar:wght@300&family=Noto+Serif+Myanmar:wght@900&family=Open+Sans&family=Pacifico&family=Poppins:wght@300;400;500;600;700;800&family=Prata&family=Preahvihear&family=Raleway:wght@300&family=Readex+Pro&family=Roboto+Slab&family=Roboto:wght@500&family=Sansita:ital,wght@1,800&family=Send+Flowers&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Kalam:wght@700&family=Satisfy&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Protest+Riot&display=swap');
+
+body{
+    background: #F1F0E8;
+    overflow: hidden;
+}
+
+.logobox{
+    position: absolute;
+    left: -20px;
+}
+
+#logo{
+    scale: 25%;
+    margin-top: -95px;
+    margin-bottom: -170px;
+}
+
+#logoTxt{
+    margin-left: -140px;
+    font-size: 30px;
+    font-family: 'Kaushan Script';
+}
+
+#div1{
+    position: absolute;
+    margin-top: 210px;
+    margin-left: 180px;
+    font-size: 22px;   
+}
+
+#div2{
+    font-size: 55px;
+    font-family: 'Kalnia', serif;
+}
+
+#span1{
+    color: #f92828;
+    
+}
+
+#div3{
+    margin-left: 10px;
+    padding-top: 10px;
+    font-family: 'Alata';
+}
+
+#button{
+    margin-left: 10px;
+    margin-top: 20px;
+    padding: 7px 20px 7px 20px;
+    background-color: #f1b151;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.2s all;
+}
+
+#button:hover{
+    background-color: #333;
+    color: white;
+}
+
+#Book{
+    scale: 80%;
+    position: absolute;
+    margin-left: 800px;
+    margin-top: -60px;
+}
+
+.box1{
+    width: 999px;
+    height: 999px;
+    left: 752px;
+    top: -164px;
+    position: absolute;
+    background: #ee950e;
+    border-radius: 9999px;
+}
+
+#head{
+    font-family: 'Protest Riot';
+    color: #ff9e1f;
+    text-shadow: 2px 2px #333;
+}
+
+#signupBox {
+    display: none; /* Initially hide the signup box */
+    background-color: #F1F0E8;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 20px;
+    position: absolute;
+    font-family: sans-serif;
+    font-weight: bold;
+    top: 50%;
+    left: 75%;
+    transform: translate(-50%, -50%);
+    width: 350px;
+}
+
+#signupBox input{
+    outline: none;
+    border-top:none;
+    border-right:none;
+    border-left: none;
+    background-color: transparent;
+    border-bottom: 1px solid #333;   
+}
+
+#signupBox i{
+   margin-left: 340px;
+   margin-top: -5px;
+   scale: 150%;
+   position: absolute;
+   transition: 0.2s all;
+}
+
+#signupBox i:hover{
+   color: red;
+   scale: 200%;
+}
+
+#signinBox {
+    display: none; /* Initially hide the signin box */
+    background-color: #F1F0E8;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 20px;
+    position: absolute;
+    font-family: sans-serif;
+    font-weight: bold;
+    top: 50%;
+    left: 75%;
+    transform: translate(-50%, -50%);
+    z-index: 999;
+    width: 350px;
+}
+
+#signinBox input{
+    outline: none;
+    border-top:none;
+    border-right:none;
+    border-left: none;
+    background-color: transparent;
+    border-bottom: 1px solid #333;   
+}
+
+#signinBox i{
+    margin-left: 340px;
+    margin-top: -5px;
+    scale: 150%;
+    position: absolute;
+    transition: 0.2s all;
+ }
+ 
+ #signinBox i:hover{
+    color: red;
+    scale: 200%;
+ }
+
+ #sign{
+    margin: 10px 0 10px 0;
+    background-color: #f1b151;
+    border-radius: 10px;
+    border: 1px solid #333;
+    padding: 5px 10px 5px 10px;
+    font-weight: bold;
+    transition: 0.2s all;
+ }
+
+ #sign:hover{
+    background-color: #333;
+    color: white;
+ }

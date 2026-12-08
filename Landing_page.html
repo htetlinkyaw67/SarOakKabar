@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="Landing_page.css">
+    <title>Saroakkabar</title>
+</head>
+<body>
+    <div class="logobox">
+        <img src="Logo\Logo3.png" id="logo"><sapn id="logoTxt">SarOakKabar</sapn>
+    </div>
+
+    <div id="div1">
+        <div id="div2">What Book Are<br> You Looking For?</div>
+        <div id="div3">We are <span id="span1">HERE</span>! The best library near you.</div>
+        <button id="button" onclick="signup()">Let's read</button>
+    </div>
+
+    <img class="box1" src="Photo/saroaksin.jpg"></img>
+   
+    <div id="signupBox" hidden>
+        <i class="fa-solid fa-circle-xmark" onclick="ccc()"></i>
+        <form id="signupForm" style="line-height: 35px;" action="Home.html">
+        <center><h1 id="head">Sign Up</h1>
+        <table>
+        <tr>
+            <td>User Name : </td>
+            <td><input type="text" id="name" name="name" required></td>
+        </tr>
+        <tr>
+            <td>Email : </td>
+            <td><input type="email" id="email" name="email" required></td>
+        </tr>
+        <tr>
+            <td>Birth Date : </td>
+            <td><input type="date" id="bd" name="bd" required></td>
+        </tr>
+        <tr>
+            <td>Password : </td>
+            <td><input type="password" id="pass" name="pass" pattern="[a-zA-Z0-9]{8}" required></td>
+        </tr>  
+        <tr>
+            <td>Confirm Password : </td>
+            <td><input type="password" id="cpass" name="cpass" pattern="[a-zA-Z0-9]{8}" required></td>
+        </tr>  
+        <tr>
+            <td colspan="2"><center><button id="sign" onclick="go(event)">Sign Up</button></center></td>
+        </tr>  
+        </table></center>
+        <center>Already have an account? <a href="#" onclick="Signin()" style="color:blue;">Sign in</a></center>
+        </form>
+        
+    </div>
+    <div id="signinBox" hidden>
+        <i class="fa-solid fa-circle-xmark" onclick="ccc()"></i>
+        <form id="signinForm" style="line-height: 35px;" action="Home.html">
+            <center><h1 id="head">Sign In</h1>
+            <table>
+            <tr>
+                <td>User Name : </td>
+                <td><input type="text" id="Lname" name="Lname" required></td>
+            </tr>
+            <tr>
+                <td>Email : </td>
+                <td><input type="email" id="Lemail" name="Lemail" required></td>
+            </tr>
+            <tr>
+                <td>Password : </td>
+                <td><input type="password" id="Lpass" name="Lpass" pattern="[a-zA-Z0-9]{8}" required></td>
+            </tr>   
+            <tr>
+                <td colspan="2"><center><button id="sign" onclick="home(event)">Sign In</button></center></td>
+            </tr>
+         </table> 
+         </center>
+         <center>If you don't have any account <a href="#" onclick="signup()" style="color:blue;">Sign up</a></center>
+        </form>
+    </div>
+
+    <script>
+    function signup(){
+        document.getElementById("signupBox").style.display = "block";
+        document.getElementById("signinBox").style.display = "none";
+    }
+
+    function Signin() {
+        document.getElementById("signinBox").style.display = "block";
+        document.getElementById("signupBox").style.display = "none";
+    }
+
+    function ccc(){
+        document.getElementById("signinBox").style.display = "none";
+        document.getElementById("signupBox").style.display = "none";
+    }
+
+    function go(event) {
+        var name = document.getElementById("name").value;
+        var pw = document.getElementById("pass").value;
+        var Cpw = document.getElementById("cpass").value;
+
+        if (pw != Cpw) {
+            alert("Your password does not match!");
+            event.preventDefault();
+        } else {
+            sessionStorage.setItem("name", name);
+        }
+    }
+
+    function home(event){
+        var name = document.getElementById("Lname").value;
+        sessionStorage.setItem("name", name);
+    }
+    </script>
+
+    
+</body>
+</html>

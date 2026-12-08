@@ -1,0 +1,484 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+
+body{
+    background: #F1F0E8;
+    height: 2545px;
+    font-family: sans-serif;
+}
+
+#header{
+    margin-top: -10px;
+    top: -1px;
+    left: 0px;
+    width: 100%;
+    height: 90px;
+    position: sticky;
+    background-color: #C3E2C2;
+    z-index: 999;
+}
+
+#logobox{
+    position: absolute;
+    left: -70px;
+    top: -40px;
+}
+
+#logo, #logoo{
+    scale: 25%;
+    margin-top: -95px;
+    margin-bottom: -170px;
+}
+
+#logoTxt {
+    margin-left: -140px;
+    font-size: 30px;
+    font-family: 'Kaushan Script';
+}
+
+.link{
+    margin-top: 35px;
+    margin-left: 480px;
+    position: absolute;
+    font-family: sans-serif;
+    font-size: 17px;
+}
+
+.link a{
+    margin-left: 30px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.link a:hover {
+    border-bottom: 2px solid #333;
+}
+
+#ReviewPage{
+    border-bottom: 2px solid #333;
+}
+
+#labgenre{
+    margin-left: 40px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+#genreSelect {
+    padding: 3px 0px 3px 5px;
+    color: #333;
+    border-radius: 5px;
+    border: 2px solid #333;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#searchContainer{
+    width: 250px;
+    height: 40px;
+    background-color: #fff;
+    left: 1070px;
+    top: 30px;
+    position: absolute;
+    padding: 0 0 0 10px;
+}
+
+#searchBox{
+    width: 130px;
+    height: 40px;
+    background-color: #fff;
+    position: absolute;
+    outline: none;
+    border: none;
+    padding: 0 10px 0 10px;
+}
+
+#searchContainer i{
+    margin-top: 10px;
+}
+
+#searchBtn{
+    position: absolute;
+    margin-left: 180px;
+    border-radius: 5px;
+    border: none;
+    background-color: #f3c757;
+    padding: 12px 8px 12px 8px;
+    font-weight: bold;
+    transition: 0.2s all;
+}
+
+#searchBtn:hover{
+    background-color: #333;
+    color: #fff;
+}
+
+.profile{
+    top: 7px;
+    left: 1400px;
+    position: absolute;
+    width: 75px;
+    height: 75px;
+    border-radius: 999px;
+    background-color: #f3e057;
+    border-radius: 50%;
+    border: 1px solid #333;
+    cursor: pointer;
+}
+
+.pfbox{
+    display: none;
+    position: fixed;
+    margin-top: 90px;
+    margin-left: 1235px;
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+    background-color: whitesmoke;
+    box-shadow: 0 0 10px #333;
+    padding: 10px;
+}
+
+.pfimg{
+    width: 80px;
+    border-radius: 50%;
+    border: 1px solid #333;
+}
+
+.pfName{
+    margin-top: -90px;
+    margin-left: 95px;
+}
+
+.Name{
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 14px;
+}
+
+.manage{
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: lighter;
+    color: #333;
+    transition: all 0.3s;
+}
+
+.manage:hover{
+    color: #F79400;
+    text-decoration: underline;
+}
+
+hr{
+    margin-top: 15px;
+}
+
+.pfbody{
+    font-family: sans-serif;
+    padding-top: 15px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+
+.set{
+    padding-bottom: 20px;
+}
+
+.setting{
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.setting:hover{
+    color: #F79400;
+}
+
+.help{
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.help:hover{
+    color: #F79400;
+}
+
+.pfbody i{
+    margin-right: 10px;
+}
+
+.pffooter{
+    font-family: sans-serif;
+    font-weight: bold;
+    padding-top: 10px;
+    padding-left: 10px;
+    font-size: 18px;   
+    padding-bottom: 10px;
+    transition: all 0.3s;
+}
+
+.pffooter:hover{
+    border-radius: 10px;
+    background-color: #F79400;
+}
+
+.logout{
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.logout:hover{
+    color: white;
+}
+
+.pffooter i{
+    margin-right: 10px;
+}
+
+.BH{
+    width: 100%;
+    height: 400px;
+    background-color: #996b6b;
+    background-image: url(Photo/saroaksin.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.reviewLogo{
+    padding-top: 180px;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+    color: #fff;
+    font-family: sans-serif;
+}
+
+.div1{
+    display: flex;
+}
+
+#T{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.Ptext{
+    width: 600px;
+    font-family: 'Times New Roman', Times, serif;
+    padding-top: 140px;
+    padding-left: 200px;
+    text-align: justify;
+    line-height: 24px;
+    font-size: 17px;
+}
+
+.bokkk{
+    width: 100px;
+    margin-left: 60px;
+    margin-top: -80px;
+    scale: 35%;
+}
+
+.messagebox{
+    width: 300px;
+    height: 100px;
+    padding: 8px;
+    font-family: sans-serif;
+    font-size: 15px;
+}
+
+.star-widget{
+    margin-right: 68px;
+}
+   
+.star-widget input{
+    display: none;
+}
+   
+.star-widget label{
+    font-size: 30px;
+    color: #444;
+    padding: 10px;
+    float: right;
+    transition: all 0.2s ease;  
+}
+
+input:not(:checked) ~ label:hover,
+input:not(:checked) ~ label:hover ~ label{
+    color: #fd4;
+}
+
+input:checked ~ label{
+    color: #fd4;
+}
+
+input#rate-5:checked ~ label{
+    color: #fe7;
+    text-shadow: 0 0 20px #952;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -100px;
+    margin-bottom: 50px;
+}
+
+#reviewbox{
+    position: absolute;
+    width: 96.5%;
+    height: 450px;
+    background-color: #e9e9bb;
+    margin-top: 20px;
+    overflow-x: hidden;
+    padding: 0px 20px;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+}
+
+#btn{
+    margin-top: 20px;
+    margin-left: -1px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s all;
+}
+
+#btn:hover{
+    background-color: #f3c757;
+}
+
+#RText{
+    position: absolute;
+    z-index: 1;
+    padding-left: 700px;
+    padding-top: 30px;
+
+}
+
+#reviews{
+    display: flex;
+    position: absolute;
+    margin-left: 10px;
+}
+
+.r1{
+    margin-top: 90px;
+    background-color: whitesmoke;
+    padding: 20px 35px;
+    width: 275px;
+    height: 250px;
+    margin-right: 20px;
+}
+
+#quoteleft{
+    scale: 350%;
+    padding: 10px 0 10px 10px;
+    color: #F79400;
+}
+
+.rp{
+    font-family: sans-serif;
+    height: 100px;
+}
+
+.pfflex{
+    display: flex;
+    position: absolute;
+}
+
+.onlypf{
+    margin-top: 20px;
+}
+
+.rpf{
+    width: 50px;
+    border-radius: 50%;
+}
+
+.nameNrating{
+    margin-left: 15px;
+    font-family: sans-serif;
+}
+
+.rname{
+    font-size: 15px;
+    padding-top: 10px;
+}
+
+.rating{
+    scale: 80%;
+    color: #F79400;
+    margin-top: -10px;
+    margin-left: -10px;
+}
+
+.rewfoot{
+    margin-left: -200px;
+    margin-top: 80px;
+}
+
+.leftfoot{
+    position: absolute;
+    margin-left: 380px;
+    margin-top: 780px;
+    line-height: 25px;
+    transform: translateX(-50px);
+    transition: opacity 1s, transform 1s;
+}
+
+.footer{
+    position: absolute;
+    margin-top: 570px;
+    margin-left: 51.5%;
+    width: 23rem;
+    height: 34rem;
+    border-radius: 65rem 65rem 0 0;
+    background-image: linear-gradient(#80d486, #ffffff);
+    transform: translateY(30px);
+    transition: opacity 1s, transform 1s;
+}
+
+#footer_logo{
+    margin-top: -30px;
+    margin-left: 6px;
+    scale: 50%;
+    transform: translateY(30px);
+    transition: opacity 1s, transform 1s;
+}
+
+.saroak{
+    margin-top: -120px;
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Kaushan Script';
+    transform: translateY(30px);
+    transition: opacity 1s, transform 1s;
+}
+
+.copy{
+    text-align: center;
+    padding-top: 190px;
+    transform: translateY(30px);
+    transition: opacity 1s, transform 1s;
+}
+
+.rightfoot{
+    position: absolute;
+    margin-left: 1360px;
+    margin-top: 780px;
+    line-height: 25px;
+    transform: translateX(50px);
+    transition: opacity 1s, transform 1s;
+}

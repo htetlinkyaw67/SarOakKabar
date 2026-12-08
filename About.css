@@ -1,0 +1,555 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+
+body{
+    font-family: sans-serif;
+    overflow-x: hidden;
+    background-image: linear-gradient(#C3E2C2, #d8dcd7, #F1F0E8, #ffffff);
+}
+
+#header{
+    margin-top: -10px;
+    top: -1px;
+    left: 0px;
+    width: 100%;
+    height: 90px;
+    position: sticky;
+    background-color: #C3E2C2;
+    z-index: 999;
+}
+
+#logobox{
+    position: absolute;
+    left: -70px;
+    top: -40px;
+}
+
+#logo, #logoo{
+    scale: 25%;
+    margin-top: -95px;
+    margin-bottom: -170px;
+}
+
+#logoTxt {
+    margin-left: -140px;
+    font-size: 30px;
+    font-family: 'Kaushan Script';
+}
+
+.link{
+    margin-top: 35px;
+    margin-left: 480px;
+    position: absolute;
+    font-family: sans-serif;
+    font-size: 17px;
+}
+
+.link a{
+    margin-left: 30px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.link a:hover {
+    border-bottom: 2px solid #333;
+}
+
+#aboutPage{
+    border-bottom: 2px solid #333;
+}
+
+#labgenre{
+    margin-left: 40px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+#genreSelect {
+    padding: 3px 0px 3px 5px;
+    color: #333;
+    border-radius: 5px;
+    border: 2px solid #333;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#searchContainer{
+    width: 250px;
+    height: 40px;
+    background-color: #fff;
+    left: 1070px;
+    top: 30px;
+    position: absolute;
+    padding: 0 0 0 10px;
+}
+
+#searchBox{
+    width: 130px;
+    height: 40px;
+    background-color: #fff;
+    position: absolute;
+    outline: none;
+    border: none;
+    padding: 0 10px 0 10px;
+}
+
+#searchContainer i{
+    margin-top: 10px;
+}
+
+#searchBtn{
+    position: absolute;
+    margin-left: 180px;
+    border-radius: 5px;
+    border: none;
+    background-color: #f3c757;
+    padding: 12px 8px 12px 8px;
+    font-weight: bold;
+    transition: 0.2s all;
+}
+
+#searchBtn:hover{
+    background-color: #333;
+    color: #fff;
+}
+
+.profile{
+    top: 7px;
+    left: 1400px;
+    position: absolute;
+    width: 75px;
+    height: 75px;
+    border-radius: 999px;
+    background-color: #f3e057;
+    border-radius: 50%;
+    border: 1px solid #333;
+    cursor: pointer;
+}
+
+.pfbox{
+    display: none;
+    position: fixed;
+    margin-top: 90px;
+    margin-left: 1235px;
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+    background-color: whitesmoke;
+    box-shadow: 0 0 10px #333;
+    padding: 10px;
+}
+
+.pfimg{
+    width: 80px;
+    border-radius: 50%;
+    border: 1px solid #333;
+}
+
+.pfName{
+    margin-top: -90px;
+    margin-left: 95px;
+}
+
+.Name{
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 14px;
+}
+
+.manage{
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: lighter;
+    color: #333;
+    transition: all 0.3s;
+}
+
+.manage:hover{
+    color: #F79400;
+    text-decoration: underline;
+}
+
+hr{
+    margin-top: 15px;
+}
+
+.pfbody{
+    font-family: sans-serif;
+    padding-top: 15px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+
+.set{
+    padding-bottom: 20px;
+}
+
+.setting{
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.setting:hover{
+    color: #F79400;
+}
+
+.help{
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.help:hover{
+    color: #F79400;
+}
+
+.pfbody i{
+    margin-right: 10px;
+}
+
+.pffooter{
+    font-family: sans-serif;
+    font-weight: bold;
+    padding-top: 10px;
+    padding-left: 10px;
+    font-size: 18px;   
+    padding-bottom: 10px;
+    transition: all 0.3s;
+}
+
+.pffooter:hover{
+    border-radius: 10px;
+    background-color: #F79400;
+}
+
+.logout{
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.logout:hover{
+    color: white;
+}
+
+.pffooter i{
+    margin-right: 10px;
+}
+
+#hh{
+    text-align: center;
+    padding-top: 30px;
+}
+
+.abt{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 1200px;
+    margin: 100px auto;
+}
+
+#p1{
+    width: 500px;
+    text-align: justify;
+    padding-left: 50px;
+}
+
+.b{
+    margin-left: 100px;
+}
+
+.saroaksin{
+    margin-left: 30px;
+    margin-top: -50px;
+    width: 280px;
+}
+
+.b1{
+    margin-top: -70px;
+    margin-left: -20px;
+    width: 500px;
+}
+
+.abtBody{
+    width: 100%;
+    height: 200px;
+    background-color: #dad389;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 100px;
+}
+
+.threebook_side{
+    width: 500px;
+    margin-left: 100px;
+}
+
+#readNow{
+    padding: 8px 13px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s all;
+}
+
+#readNow:hover{
+    background-color: #333;
+    color: #fff;
+}
+
+.threebook{
+    margin-top: -20px;
+    margin-left: 50px;
+}
+
+.imgbox1{
+    transform: rotate(-12.45deg);
+}
+
+.imgbox2{
+    margin-left: 100px;
+}
+
+.imgbox3{
+    margin-left: 200px;
+    transform: rotate(12.45deg);
+}
+
+#bimg1{
+    width: 160px;
+    height: 220px;
+    position: absolute;
+    box-shadow: 0px 0px 5px #333;
+}
+
+.team{
+    margin-top: 150px;
+    margin-left: -208px;
+    width: 120rem;
+    height: 70rem;
+    background-color: #48abe0;
+    border-radius: 65rem 65rem 0 0;
+    background-image: linear-gradient(#ef8b67, #ffffff);
+}
+
+.member1{
+    width: 150px;
+    height: 150px;
+    border-radius: 999px;
+    background-color: #ef8b67;
+    position: absolute;
+    margin-left: 400px;
+    top: 1980px;
+    transition: 0.3s all;
+}
+
+.member1:hover{
+    width: 150px;
+    height: 200px;
+    border-radius: 10px;
+    background-color: #fff;
+    scale: 120%;
+}
+
+.member1:hover .name, .member1:hover .rno{
+    opacity: 1;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.name{
+    margin-top: 5px;
+    font-weight: bold;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.rno{
+    margin-top: 2px;
+    text-align: center;
+    font-size: 13px;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.member2{
+    width: 150px;
+    height: 150px;
+    border-radius: 999px;
+    background-color: #ef8b67;
+    position: absolute;
+    margin-left: 610px;
+    top: 1800px;
+    transition: 0.3s all;
+}
+
+.member2:hover{
+    width: 150px;
+    height: 200px;
+    border-radius: 10px;
+    background-color: #fff;
+    scale: 120%;
+}
+.member2:hover .name, .member2:hover .rno{
+    opacity: 1;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.member3{
+    width: 150px;
+    height: 150px;
+    border-radius: 999px;
+    background-color: #ef8b67;
+    position: absolute;
+    margin-left: 880px;
+    top: 1730px;
+    transition: 0.3s all;
+}
+
+.member3:hover{
+    width: 150px;
+    height: 200px;
+    border-radius: 10px;
+    background-color: #fff;
+    scale: 120%;
+}
+
+.member3:hover .name, .member3:hover .rno{
+    opacity: 1;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.member4{
+    width: 150px;
+    height: 150px;
+    border-radius: 999px;
+    background-color: #ef8b67;
+    position: absolute;
+    margin-left: 1160px;
+    top: 1800px;
+    transition: 0.3s all;
+}
+
+.member4:hover{
+    width: 150px;
+    height: 200px;
+    border-radius: 10px;
+    background-color: #fff;
+    scale: 120%;
+}
+
+.member4:hover .name, .member4:hover .rno{
+    opacity: 1;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.member5{
+    width: 150px;
+    height: 150px;
+    border-radius: 999px;
+    background-color: #ef8b67;
+    position: absolute;
+    margin-left: 1380px;
+    top: 1980px;
+    transition: 0.3s all;
+}
+
+.member5:hover{
+    width: 150px;
+    height: 200px;
+    border-radius: 10px;
+    background-color: #fff;
+    scale: 120%;
+}
+
+.member5:hover .name, .member5:hover .rno{
+    opacity: 1;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.photo{
+    width: 150px;
+    height: 150px;
+    border-radius: 999px;
+    transition: 0.3s all;
+}
+
+.photo:hover{
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+}
+
+@font-face{
+    font-family: happy;
+    src: url(Happy.ttf);
+}
+
+.teamLogo{
+    font-family: happy;
+    position: absolute;
+    margin-left: 820px;
+    top: 2030px;
+    font-size: 70px;
+    color: #fff;
+    text-shadow: 0px 0px 10px #333;
+    transform: translateY(30px);
+    transition: opacity 1s, transform 1s;
+}
+
+.leftfoot{
+    position: absolute;
+    margin-left: 380px;
+    margin-top: 780px;
+    line-height: 25px;
+    transform: translateX(-50px);
+    transition: opacity 1s, transform 1s;
+}
+
+.footer{
+    position: absolute;
+    margin-top: 570px;
+    margin-left: 51.5%;
+    width: 23rem;
+    height: 34rem;
+    border-radius: 65rem 65rem 0 0;
+    background-image: linear-gradient(#67b4ef, #ffffff);
+    transform: translateY(30px);
+    transition: opacity 1s, transform 1s;
+}
+
+#footer_logo{
+    margin-top: -30px;
+    margin-left: 6px;
+    scale: 50%;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s, transform 1s;
+}
+
+.saroak{
+    margin-top: -120px;
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Kaushan Script';
+    transform: translateY(30px);
+    transition: opacity 1s, transform 1s;
+}
+
+.copy{
+    text-align: center;
+    padding-top: 190px;
+    transform: translateY(30px);
+    transition: opacity 1s, transform 1s;
+}
+
+.rightfoot{
+    position: absolute;
+    margin-left: 1360px;
+    margin-top: 780px;
+    line-height: 25px;
+    transform: translateX(50px);
+    transition: opacity 1s, transform 1s;
+}

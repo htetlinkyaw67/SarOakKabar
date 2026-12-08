@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="Review.css">
+    <title>Saroakkabar</title>
+</head>
+<body>
+    <div id="header">
+        <div id="logobox">
+            <img src="Logo\Logo3.png" id="logo"><sapn id="logoTxt">SarOakKabar</sapn>
+        </div>
+
+        <div class="link">
+            <a href="Home.html">Home</a>
+
+            
+            <label for="genreSelect" id="labgenre">Genre:</label>
+                <select id="genreSelect" onchange="filterBooks()">
+                    <option value="all">All</option>
+                    <option value="Story">Story</option>
+                    <option value="Cooking">Cooking</option>
+                    <option value="Horror">Horror</option>
+                    <option value="Comics">Comics</option>
+                    <option value="Health">Health</option>
+                    <option value="Educational">Educational</option>
+                    <option value="Romance">Romance</option>
+                    <option value="Fantasy">Fantasy</option>
+                </select>
+
+            <a href="Review.html" id="ReviewPage">Review</a>
+            <a href="About.html">About</a>
+        </div>
+
+        <div id="searchContainer">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="searchBox" placeholder="Search here ..." onkeypress="handleKeyPress(event)">
+            <button onclick="searchBooks()" id="searchBtn">Search</button>
+        </div>
+    
+        <img class="profile" src="Photo/profilePic.png" onclick="profileFun()" id="PfImage"></img>
+
+        <script>
+            document.addEventListener("DOMContentLoaded", function() {
+            var name = sessionStorage.getItem("name");
+            var nameElement = document.querySelector(".pfName .Name");
+
+            if (name) {
+                nameElement.innerHTML = name;
+            } else {
+                nameElement.innerHTML = "Default Name";
+            }
+        });
+        </script>
+
+        <div class="pfbox" id="pfBox">
+            <img src="Photo/profilePic.png" class="pfimg">
+            <div class="pfName">
+                <p class="Name">Luffy</p>
+                <a href="#" class="manage">Manage your profile</a>
+            </div>
+            <hr>
+            <div class="pfbody">
+                <div class="set"><a href="#" class="setting"><i class="fa-solid fa-gear"></i>Setting</a></div>
+                <a href="#" class="help"><i class="fa-solid fa-circle-info"></i>Help & Support</a>
+            </div>
+            <hr>
+            <div class="pffooter">
+                <a href="landing_page.html" class="logout"><i class="fa-solid fa-arrow-right-from-bracket"></i>Log out</a>
+            </div>
+            
+        </div>
+    </div>
+
+    <div class="BH" onclick="forPfBox()">
+        <div class="reviewLogo">Give a review to this website</div>
+    </div>
+    
+    <div class="reviewBoxPage" onclick="forPfBox()">
+        <div class="div1">
+            <div class="Ptext">
+                <p><span id="T">T</span>ell us what you like and don't like about our website! We'd love to hear about the things you enjoy, such as the easy-to-use interface, diverse book collection, personalized recommendations, and the friendly community engagement. Let us know if there's anything you think we could improve or add to make your experience even better.</p>
+                <p>Feel free to give stars to rate your overall satisfaction with our website. Your feedback is crucial in helping us understand what works well and where we can make enhancements. We value your input and look forward to receiving your review to continue making our platform a great place for book enthusiasts like you!</p>
+            </div>
+            <div class="bokkk">
+                <img src="Photo/bookkkk.png">
+            </div>
+        </div>
+        
+        <div class="container">
+            <form id="reviewForm">
+              <h3 class="leavetext">Leave us a message</h3>
+              <textarea class="messagebox" id="comment" required></textarea>
+
+              <h3 class="startext">Give stars</h3>
+            
+              <div class="star-widget">
+                <input type="radio" name="rate" id="rate-5">
+                <label for="rate-5" class="fas fa-star"></label>
+                <input type="radio" name="rate" id="rate-4">
+                <label for="rate-4" class="fas fa-star"></label>
+                <input type="radio" name="rate" id="rate-3">
+                <label for="rate-3" class="fas fa-star"></label>
+                <input type="radio" name="rate" id="rate-2">
+                <label for="rate-2" class="fas fa-star"></label>
+                <input type="radio" name="rate" id="rate-1">
+                <label for="rate-1" class="fas fa-star"></label>
+              </div>
+              <div class="btnBox">
+                <button type="button" onclick="submitReview()" id="btn">Submit</button>
+              </div>
+              
+            </form>
+        </div>
+
+        <h2 id="RText">Reviews</h2>
+        <div id="reviewbox">
+            <div id="reviews">
+                <div class="r1">
+                    <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+                    <p class="rp">This website is very good for people who like to read books like me. I recommend you guys to visit this website, you guys will definitely like it.</p>
+                    <div class="pfflex">
+                        <div class="onlypf">
+                            <img src="Photo/profilePic.png" class="rpf">
+                        </div>
+                        
+                        <div class="nameNrating">
+                            <h3 class="rname">Aung Aung</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="r1">
+                    <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+                    <p class="rp">This website is very good for people who like to read books like me. I recommend you guys to visit this website, you guys will definitely like it.</p>
+                    <div class="pfflex">
+                        <div class="onlypf">
+                            <img src="Photo/profilePic.png" class="rpf">
+                        </div>
+                        
+                        <div class="nameNrating">
+                            <h3 class="rname">Hla Hla</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="r1">
+                    <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+                    <p class="rp">This website is very good for people who like to read books like me. I recommend you guys to visit this website, you guys will definitely like it.</p>
+                    <div class="pfflex">
+                        <div class="onlypf">
+                            <img src="Photo/profilePic.png" class="rpf">
+                        </div>
+                        
+                        <div class="nameNrating">
+                            <h3 class="rname">Tun Tun</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="r1">
+                    <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+                    <p class="rp">This website is very good for people who like to read books like me. I recommend you guys to visit this website, you guys will definitely like it.</p>
+                    <div class="pfflex">
+                        <div class="onlypf">
+                            <img src="Photo/profilePic.png" class="rpf">
+                        </div>
+                        
+                        <div class="nameNrating">
+                            <h3 class="rname">Aye Aye</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="r1">
+                    <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+                    <p class="rp">This website is very good for people who like to read books like me. I recommend you guys to visit this website, you guys will definitely like it.</p>
+                    <div class="pfflex">
+                        <div class="onlypf">
+                            <img src="Photo/profilePic.png" class="rpf">
+                        </div>
+                        
+                        <div class="nameNrating">
+                            <h3 class="rname">Nu Nu</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="r1">
+                    <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+                    <p class="rp">This website is very good for people who like to read books like me. I recommend you guys to visit this website, you guys will definitely like it.</p>
+                    <div class="pfflex">
+                        <div class="onlypf">
+                            <img src="Photo/profilePic.png" class="rpf">
+                        </div>
+                        
+                        <div class="nameNrating">
+                            <h3 class="rname">Yin Yin</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="rewfoot">
+        <div class="leftfoot">
+            <b>Contact:</b><br>
+            +959678468981<br>
+            +957621147888
+            <br><br><br>
+            <b>Mail:</b><br>
+            Saroakkabar@gmail.com<br>
+            htetlinkyaw591@gmail.com
+        </div>
+    
+        <div class="footer">
+            <img src="Logo/Logo3.png" id="footer_logo">
+            <div class="saroak">SarOakKabar</div>
+            <div class="copy">© 2024Copyright:Saroakkabar.com</div>
+        </div>
+    
+        <div class="rightfoot">
+            <b>Social Media:</b><br>
+            <i class="fa-brands fa-facebook"></i> Facebook<br>
+            <i class="fa-brands fa-instagram"></i> Instagram<br>
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </div>
+    </div>
+    
+
+    <script>
+        function submitReview() {
+          const comment = document.getElementById('comment').value;
+          const rating = document.querySelector('input[name="rate"]:checked');
+    
+          if (!comment || !rating) {
+          alert('Please enter a comment and select a star rating.');
+          return;
+          }
+          else{
+
+          const ratingValue = rating.id.split('-')[1];
+
+          const reviewBox = document.createElement('div');
+          reviewBox.classList.add('r1');
+          reviewBox.innerHTML = `
+              <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+              <p class="rp">${comment}</p>
+              <div class="pfflex">
+                  <div class="onlypf">
+                    <img src="Photo/profilePic.png" class="rpf">
+                  </div>
+                  
+                  <div class="nameNrating">
+                      <h3 class="rname">${sessionStorage.getItem('name')}</h3>
+                      <div class="rating">
+                          ${Array.from({ length: ratingValue }, (_, index) => `
+                              <i class="fas fa-star"></i>
+                          `).join('')}
+                          ${Array.from({ length: 5 - ratingValue }, (_, index) => `
+                              <i class="far fa-star"></i>
+                          `).join('')}
+                      </div>
+                  </div>
+              </div>
+          `;
+
+            const reviewsContainer = document.getElementById('reviews');
+            reviewsContainer.insertBefore(reviewBox, reviewsContainer.firstChild);
+            document.getElementById('comment').value = '';
+            rating.checked = false;
+
+          }
+        }
+
+        function profileFun(){
+        document.getElementById('pfBox').style.display = 'block';
+        }
+
+        function forPfBox(){
+        document.getElementById('pfBox').style.display = 'none';
+        }
+
+        function profileFun(){
+        document.getElementById('pfBox').style.display = 'block';
+        }
+
+        function forPfBox(){
+        document.getElementById('pfBox').style.display = 'none';
+        }
+
+
+        document.addEventListener("DOMContentLoaded", function () {
+        window.addEventListener("scroll", function () {
+
+            const left = document.querySelector(".leftfoot");
+            const footer = document.querySelector(".footer");
+            const footer_logo = document.getElementById("footer_logo");
+            const saroak = document.querySelector(".saroak");
+            const copy = document.querySelector(".copy");
+            const right = document.querySelector(".rightfoot");
+
+            const scrollPosition = window.scrollY;
+
+                if (scrollPosition > 1600) {
+                    left.style.opacity = "1";
+                    left.style.transform = "translateX(0)";
+                    footer.style.opacity = "1";
+                    footer.style.transform = "translateY(0)";
+                    footer_logo.style.opacity = "1";
+                    footer_logo.style.transform = "translateY(0)";
+                    saroak.style.opacity = "1";
+                    saroak.style.transform = "translateY(0)";
+                    copy.style.opacity = "1";
+                    copy.style.transform = "translateY(0)";
+                    right.style.opacity = "1";
+                    right.style.transform = "translateX(0)";
+                } else {
+                    left.style.opacity = "0";
+                    left.style.transform = "translateX(-50px)";
+                    footer.style.opacity = "0";
+                    footer.style.transform = "translateY(30px)";
+                    footer_logo.style.opacity = "0";
+                    footer_logo.style.transform = "translateY(30px)";
+                    saroak.style.opacity = "0";
+                    saroak.style.transform = "translateY(30px)";
+                    copy.style.opacity = "0";
+                    copy.style.transform = "translateY(30px)";
+                    right.style.opacity = "0";
+                    right.style.transform = "translateX(50px)";
+                }
+            });
+        });
+    </script>
+</body>
+</html>

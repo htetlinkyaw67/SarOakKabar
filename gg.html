@@ -1,0 +1,39 @@
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>About</th>
+        <th>Pages</th>
+    </tr>
+    <tr>
+        <td>001</td>
+        <td>PROFILE</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>002</td>
+        <td>EDUCATIONAL BACKGROUND</td>
+        <td>2</td>
+    </tr>
+    <tr>
+        <td>003</td>
+        <td>PROJECTS</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>004</td>
+        <td>ACTIVITIES</td>
+        <td>5</td>
+    </tr>
+</table>
+
+<script>
+    var cells = document.querySelectorAll('td');
+
+    cells.forEach(function(id) {
+        if (id.textContent === '001') {
+            id.addEventListener('click', function() {
+                window.location.href = 'Profile.html';
+            });
+        }
+    });
+</script>

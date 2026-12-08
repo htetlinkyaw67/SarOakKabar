@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="About.css">
+    <title>Saroakkabar</title>
+</head>
+<body>
+    <div id="header">
+        <div id="logobox">
+            <img src="Logo\Logo3.png" id="logo"><sapn id="logoTxt">SarOakKabar</sapn>
+        </div>
+
+        <div class="link">
+            <a href="Home.html">Home</a>
+
+            
+            <label for="genreSelect" id="labgenre">Genre:</label>
+                <select id="genreSelect" onchange="filterBooks()">
+                    <option value="all">All</option>
+                    <option value="Story">Story</option>
+                    <option value="Cooking">Cooking</option>
+                    <option value="Horror">Horror</option>
+                    <option value="Comics">Comics</option>
+                    <option value="Health">Health</option>
+                    <option value="Educational">Educational</option>
+                    <option value="Romance">Romance</option>
+                    <option value="Fantasy">Fantasy</option>
+                </select>
+
+            <a href="Review.html">Review</a>
+            <a href="About.html" id="aboutPage">About</a>
+        </div>
+
+        <div id="searchContainer">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="searchBox" placeholder="Search here ..." onkeypress="handleKeyPress(event)">
+            <button onclick="searchBooks()" id="searchBtn">Search</button>
+        </div>
+    
+        <img class="profile" src="Photo/profilePic.png" onclick="profileFun()" id="PfImage"></img>
+
+        <script>
+            document.addEventListener("DOMContentLoaded", function() {
+            var name = sessionStorage.getItem("name");
+            var nameElement = document.querySelector(".pfName .Name");
+
+            if (name) {
+                nameElement.innerHTML = name;
+            } else {
+                nameElement.innerHTML = "Default Name";
+            }
+        });
+        </script>
+
+        <div class="pfbox" id="pfBox">
+            <img src="Photo/profilePic.png" class="pfimg">
+            <div class="pfName">
+                <p class="Name">Luffy</p>
+                <a href="#" class="manage">Manage your profile</a>
+            </div>
+            <hr>
+            <div class="pfbody">
+                <div class="set"><a href="#" class="setting"><i class="fa-solid fa-gear"></i>Setting</a></div>
+                <a href="#" class="help"><i class="fa-solid fa-circle-info"></i>Help & Support</a>
+            </div>
+            <hr>
+            <div class="pffooter">
+                <a href="landing_page.html" class="logout"><i class="fa-solid fa-arrow-right-from-bracket"></i>Log out</a>
+            </div>
+            
+        </div>
+    </div>
+
+    <div class="AB" onclick="forPfBox()">
+        <h1 id="hh">About Us</h1>
+        <div class="abt">
+            <div class="pp">
+                <p id="p1">Welcome to SarOakKabar, your digital haven for the world of literature and knowledge. SarOakKabar is more than just an online library; it's a community-driven platform designed to ignite the passion for reading and learning.</p>
+                <p id="p1">At SarOakKabar, we believe in the transformative power of books. Whether you're an avid reader, a student, or a lifelong learner, our vast collection caters to all tastes and interests. From timeless classics to contemporary bestsellers, from academic journals to niche publications, we strive to offer a comprehensive selection that enriches your reading experience.</p>
+            </div>
+            
+            <div class="b">
+                <img src="Photo/Booksss.png" class="saroaksin">
+            </div>
+        </div>
+
+        <div class="abtBody">
+            <div class="threebook_side">
+                <p>"Explore a universe of knowledge at your fingertips with our free online library, <b><i>SarOakKabar!</i></b> Immerse yourself in a vast collection of books spanning genres from classics to contemporary bestsellers. Accessible anytime, anywhere – <b><i>SarOakKabar</i></b> is your gateway to a literary journey without limits. Join for free and let the reading adventures unfold!"</p>
+                <button id="readNow" onclick="readNow()">Read Now!</button>
+            </div>
+            <div class="threebook">
+                <div class="imgbox1">
+                    <img src="BookCover/SeinBayDar.png" id="bimg1">
+                </div>
+                <div class="imgbox3">
+                    <img src="BookCover/DailyCurry.png" id="bimg1">
+                </div> 
+                <div class="imgbox2">
+                    <img src="BookCover/HarryPotter.png" id="bimg1">
+                </div>  
+            </div>
+        </div>
+
+        <div class="abt">
+            <div class="b">
+                <img src="Photo/digital-2.png" class="b1">
+            </div>
+
+            <div class="pp">
+                <p id="p1">Our mission is to make knowledge accessible to everyone, anytime, anywhere. With SarOakKabar, you can dive into the world of literature from the comfort of your own home or on the go. Our user-friendly interface ensures seamless navigation, allowing you to discover new titles, explore different genres, and build your personal library with ease.</p>
+                <p id="p1">But SarOakKabar is more than just a repository of books. It's a dynamic platform where readers connect, engage, and share their love for literature. Join discussions, participate in book clubs, or simply connect with fellow readers who share your interests. Our community is vibrant, diverse, and inclusive, welcoming readers from all walks of life.</p>
+            </div>
+            
+            
+        </div>
+
+        <div class="team">
+            <div class="teamLogo">OUR TEAM</div>
+                <div class="member1">
+                    <img src="Photo/KhwaNyoTun.jpg" class="photo">
+                    <div class="name">Khwa Nyo Tun</div>
+                    <div class="rno">UCSTT(22-23)-056</div>
+                </div>
+                <div class="member2">
+                    <img src="Photo/ZonGabyarSoe.jpg" class="photo">
+                    <div class="name">Zon Gabyar Soe</div>
+                    <div class="rno">UCSTT(22-23)-003</div>
+                </div>
+                <div class="member3">
+                    <img src="Photo/HtetLinKyaw.jpg" class="photo">
+                    <div class="name">Htet Lin Kyaw</div>
+                    <div class="rno">UCSTT(22-23)-030</div>
+                </div>
+                <div class="member4">
+                    <img src="Photo/MoeEiEiNyine.jpg" class="photo">
+                    <div class="name">Moe Ei Ei Nyine</div>
+                    <div class="rno">UCSTT(22-23)-037</div>
+                </div>
+                <div class="member5">
+                    <img src="Photo/HtayHtayWin.jpg" class="photo">
+                    <div class="name">Htay Htay Win</div>
+                    <div class="rno">UCSTT(22-23)-021</div>
+                </div>
+            
+            <div class="leftfoot">
+                <b>Contact:</b><br>
+                +959678468981<br>
+                +957621147888
+                <br><br><br>
+                <b>Mail:</b><br>
+                Saroakkabar@gmail.com<br>
+                htetlinkyaw591@gmail.com
+            </div>
+
+            <div class="footer">
+                <img src="Logo/Logo3.png" id="footer_logo">
+                <div class="saroak">SarOakKabar</div>
+                <div class="copy">© 2024Copyright:Saroakkabar.com</div>
+            </div>
+
+            <div class="rightfoot">
+                <b>Social Media:</b><br>
+                <i class="fa-brands fa-facebook"></i> Facebook<br>
+                <i class="fa-brands fa-instagram"></i> Instagram<br>
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+        function profileFun(){
+        document.getElementById('pfBox').style.display = 'block';
+        }
+
+        function forPfBox(){
+        document.getElementById('pfBox').style.display = 'none';
+        }
+
+
+        document.addEventListener("DOMContentLoaded", function () {
+        window.addEventListener("scroll", function () {
+            const ourteam = document.querySelector(".teamLogo");
+
+            const left = document.querySelector(".leftfoot");
+            const footer = document.querySelector(".footer");
+            const footer_logo = document.getElementById("footer_logo");
+            const saroak = document.querySelector(".saroak");
+            const copy = document.querySelector(".copy");
+            const right = document.querySelector(".rightfoot");
+
+            const scrollPosition = window.scrollY;
+
+                if(scrollPosition > 1450){
+                    ourteam.style.opacity = "1";
+                    ourteam.style.transform = "translateY(0)";
+                } else {
+                    ourteam.style.opacity = "0";
+                    ourteam.style.transform = "translateY(50px)";
+                }
+
+                if (scrollPosition > 2000) {
+                    left.style.opacity = "1";
+                    left.style.transform = "translateX(0)";
+                    footer.style.opacity = "1";
+                    footer.style.transform = "translateY(0)";
+                    footer_logo.style.opacity = "1";
+                    footer_logo.style.transform = "translateY(0)";
+                    saroak.style.opacity = "1";
+                    saroak.style.transform = "translateY(0)";
+                    copy.style.opacity = "1";
+                    copy.style.transform = "translateY(0)";
+                    right.style.opacity = "1";
+                    right.style.transform = "translateX(0)";
+                } else {
+                    left.style.opacity = "0";
+                    left.style.transform = "translateX(-50px)";
+                    footer.style.opacity = "0";
+                    footer.style.transform = "translateY(30px)";
+                    footer_logo.style.opacity = "0";
+                    footer_logo.style.transform = "translateY(30px)";
+                    saroak.style.opacity = "0";
+                    saroak.style.transform = "translateY(30px)";
+                    copy.style.opacity = "0";
+                    copy.style.transform = "translateY(30px)";
+                    right.style.opacity = "0";
+                    right.style.transform = "translateX(50px)";
+                }
+            });
+        });
+
+        function readNow(){
+            window.location = "Home.html";
+        }
+
+    </script>
+</body>
+</html>
